@@ -20,8 +20,8 @@ rm -rf /iSaaw
 #include <stdio.h>
 
 int main() {
-    printf("Student @ SMKN 41 Jakarta\n");
-    printf("Lives: Pondok Labu, South Jakarta\n");
+    printf("Student @ SMK Negeri 1 Cikalong Kulon");
+    printf("Lives: private\n");
     printf("Status: Building my digital empire\n");
     printf("Motto: rm -rf /iSaaw\n");
     return 0;
