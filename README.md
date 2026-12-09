@@ -13,7 +13,7 @@
 
 ---
 
-### 💻 `whoami.c`
+### `whoami.c`
 
 ```c
 #include <stdio.h>
@@ -27,7 +27,7 @@ typedef struct {
 
 int main(void) {
     Developer dev = {
-        .handle = "isaaw404",
+        .handle = "M Wildan Hidayat",
         .role   = "Student & Tech Enthusiast",
         .school = "SMK Negeri 1 Cikalong Kulon",
         .interests = {"Systems Programming (C/Linux)", "Web Infrastructure", "CLI Tooling"}
